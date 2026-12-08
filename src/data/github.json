@@ -1,0 +1,22 @@
+{
+  "fetchedAt": "2026-12-09T04:00:00.000Z",
+  "user": {
+    "name": "Rishabh Kothari",
+    "login": "Rishabh-Kothari-tech",
+    "bio": "AI/ML Engineer · Agentic AI · Python | PG Diploma AI-ML @ IIT Gandhinagar | Ex-R&D Revolt Motors | Springer CCIS co-author",
+    "location": "Jaipur, Rajasthan, India",
+    "company": "IIT Gandhinagar (PG Diploma, AI/ML & Agentic AI)",
+    "avatar": "https://avatars.githubusercontent.com/u/251034528?v=4",
+    "followers": 8,
+    "publicRepos": 7
+  },
+  "repos": [
+    { "name": "support-inbox-triage", "url": "https://github.com/Rishabh-Kothari-tech/support-inbox-triage", "description": "Auto-triage for a digital bank's support inbox: routes each message to one of 7 queues or hands it to a person, so fraud never waits in the wrong queue. TF-IDF + logistic regression vs a PyTorch model, scored against the bank's cost and safety terms.", "language": "Python", "stars": 3, "topics": ["banking77","cost-sensitive-learning","intent-detection","machine-learning","nlp","out-of-scope-detection","pytorch","scikit-learn","text-classification"], "homepage": null, "pushedAt": "2026-12-08T21:13:26Z" },
+    { "name": "Rishabh-Kothari-tech", "url": "https://github.com/Rishabh-Kothari-tech/Rishabh-Kothari-tech", "description": "GitHub profile README", "language": null, "stars": 0, "topics": [], "homepage": null, "pushedAt": "2026-12-08T22:04:00Z" },
+    { "name": "marketlane-service-recovery", "url": "https://github.com/Rishabh-Kothari-tech/marketlane-service-recovery", "description": null, "language": "Jupyter Notebook", "stars": 0, "topics": [], "homepage": null, "pushedAt": "2026-11-30T18:06:45Z" },
+    { "name": "warehouse-amr-ros2", "url": "https://github.com/Rishabh-Kothari-tech/warehouse-amr-ros2", "description": null, "language": "Python", "stars": 0, "topics": [], "homepage": null, "pushedAt": "2026-11-27T09:18:18Z" },
+    { "name": "shopping-sessions-rust", "url": "https://github.com/Rishabh-Kothari-tech/shopping-sessions-rust", "description": null, "language": "Rust", "stars": 0, "topics": [], "homepage": null, "pushedAt": "2026-11-22T14:04:16Z" },
+    { "name": "c2-build1-brief-C-group-10", "url": "https://github.com/Rishabh-Kothari-tech/c2-build1-brief-C-group-10", "description": "Project for build week.", "language": "Python", "stars": 0, "topics": [], "homepage": null, "pushedAt": "2026-10-26T05:10:32Z" },
+    { "name": "steel-production-analysis", "url": "https://github.com/Rishabh-Kothari-tech/steel-production-analysis", "description": "Applied Machine Learning project - Steel Quality Prediction", "language": "Python", "stars": 0, "topics": [], "homepage": null, "pushedAt": "2026-01-19T14:58:59Z" }
+  ]
+}

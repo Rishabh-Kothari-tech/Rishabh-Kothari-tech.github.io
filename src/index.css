@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Colour tokens: midnight navy + signal cyan, with an amber accent for the engineering side. */
+:root {
+  --bg: 246 244 239;
+  --surface: 255 255 255;
+  --raised: 238 236 230;
+  --line: 214 210 200;
+  --ink: 17 24 39;
+  --muted: 84 92 108;
+  --accent: 3 132 160;
+  --amber: 191 110 10;
+  --violet: 109 76 196;
+}
+.dark {
+  --bg: 7 13 28;
+  --surface: 12 21 42;
+  --raised: 18 30 58;
+  --line: 38 54 92;
+  --ink: 232 238 248;
+  --muted: 148 163 190;
+  --accent: 54 211 245;
+  --amber: 245 176 65;
+  --violet: 151 122 255;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+
+/* Faint technical grid behind the page. */
+.grid-bg {
+  background-image:
+    linear-gradient(rgb(var(--line) / 0.22) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--line) / 0.22) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 20%, #000 30%, transparent 85%);
+}
+
+.card {
+  @apply rounded-2xl border border-line/70 bg-surface/80 backdrop-blur-sm;
+}
+.pill {
+  @apply inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-line/80 px-3 py-1 text-xs font-medium text-muted;
+}
+.kbd {
+  @apply rounded-md border border-line bg-raised px-1.5 py-0.5 font-mono text-[11px] text-muted;
+}
+.focus-ring {
+  @apply outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+}
+.dash-flow {
+  stroke-dasharray: 6 8;
+  animation: dash 1.6s linear infinite;
+}
+@keyframes dash { to { stroke-dashoffset: -28; } }
+@media (prefers-reduced-motion: reduce) { .dash-flow { animation: none; } }
