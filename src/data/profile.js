@@ -245,6 +245,7 @@ export const research = [
     role: 'Co-author',
     summary:
       'An AI-oriented strategy framework that goes beyond SWOT, PESTLE and Porter\'s Five Forces, backed by a survey of 120+ professionals from academia and industry.',
+    link: { label: 'Presentation certificate', href: '/certificates/IJCACI_2026_STRAT-AI_Presentation_Certificate.pdf' },
   },
 ]
 
